@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitcoin is upgrading</title>
+<meta name="claude:search" content="A one-page Finney Foundation public notice explaining that bitcoin is upgrading its cryptography in response to AI and quantum computing. A navy hero with a grainy blue gradient, a yellow seven-segment clock rolling over to the year 2000, and a pulldown FAQ on what holders need to do, when the upgrade happens with a table of supporting firms, press contact and technical contact. Similar to a public service notice or a software upgrade FAQ.">
+<style>
+/* VOICE  calm public notice in Finney Foundation house style
+   IDEA   a Finney landing page: navy hero band, off-white reading page, rules not boxes
+   PICTURE a seven-segment clock in yellow rolling from 11:59 PM, 12-31-99 to 12:00 AM, 01-01-00
+   COLOUR navy #03163E hero with freeform gradient and grain; off-white #FBFAF6 page; slate brown #2D2926 text; bright blue #1335BB links; yellow #F4FFA0 type on dark
+   TYPE   Helvetica Neue system stack, Bold headers at -2.5%, body at 0, line height 1.5
+   PICTURE2 one small dot field floated right in each answer
+   LAYOUT 12-column grid; clock right, title and text left; wordmark in the footer; below 960px: title and text, no clock */
+:root{color-scheme:light;--offwhite:#FBFAF6;--navy:#03163E;--blue:#1335BB;--slate:#2D2926;--yellow:#F4FFA0;--margin:max(16px,6.667vw);--gutter:max(8px,1.667vw)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--offwhite);color:var(--slate);font:17px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{padding-block:64px;padding-left:max(var(--margin),env(safe-area-inset-left,0px));padding-right:max(var(--margin),env(safe-area-inset-right,0px))}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);max-width:1664px;margin-inline:auto}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;isolation:isolate;color:var(--offwhite);padding-top:clamp(64px,8vw,128px);padding-bottom:clamp(64px,8vw,128px);background:radial-gradient(42% 58% at 14% 86%,rgba(19,53,187,.9),rgba(19,53,187,0) 72%),radial-gradient(34% 46% at 66% 8%,rgba(19,53,187,.62),rgba(19,53,187,0) 70%),radial-gradient(26% 40% at 88% 60%,rgba(19,53,187,.4),rgba(19,53,187,0) 70%),radial-gradient(22% 30% at 46% 54%,rgba(45,41,38,.75),rgba(45,41,38,0) 70%),radial-gradient(14% 22% at 97% 98%,rgba(244,255,160,.34),rgba(244,255,160,0) 70%),var(--navy)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.55;mix-blend-mode:overlay;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.hero .grid>*{position:relative;z-index:1}
+.clock{display:none}
+.clock svg{display:block;width:100%;height:auto}
+.clock .on{fill:var(--yellow)}
+.clock polygon:not(.on){fill:rgba(251,250,246,.07)}
+.copy{grid-column:1/-1}
+h1{grid-column:1/-1;margin:0 0 32px;color:var(--yellow);font-weight:700;font-size:clamp(48px,7.4vw,104px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+.hl{background:linear-gradient(transparent 62%,var(--blue) 62%)}
+.copy p{margin:0 0 16px;font-size:17px;line-height:1.5;max-width:34em}
+.copy p:last-child{margin-bottom:0}
+@media(min-width:720px){.copy p{font-size:24px}}
+@media(min-width:960px){h1{grid-column:1/8;grid-row:1}.copy{grid-column:1/8;grid-row:2}.clock{display:block;grid-column:8/13;grid-row:1/3;align-self:start;margin:16px 0 0}}
+</style>
+<header class="hero band">
+  <div class="grid">
+    <h1>Bitcoin Is <span class="hl">Upgrading.</span></h1>
+    <div class="clock" role="img" aria-label="A digital clock rolls over from 11:59 PM on December 31, 1999 to midnight, January 1, 2000.">
+      <svg id="face" viewBox="0 0 640 300" aria-hidden="true"></svg>
+    </div>
+    <div class="copy">
+      <p>On the eve of Y2K, the world was in a panic. Would dates and times in critical systems not work anymore? Was the internet broken?</p>
+      <p>It was not. We upgraded our software.</p>
+      <p>Bitcoin is no different. It is critical infrastructure, and it is upgrading too, as new threats from AI and quantum computing prompt new worries. If you are one of millions who hold bitcoin, you will eventually need to make the shift. In the meantime, your bitcoin is safe.</p>
+    </div>
+  </div>
+</header>
+
+<style>
+.faq{grid-column:1/-1}
+details{border-top:1px solid var(--slate)}
+details:last-child{border-bottom:1px solid var(--slate)}
+summary{list-style:none;cursor:pointer;position:relative;padding:24px 56px 24px 0;font-size:24px;line-height:1.1;letter-spacing:-.025em;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:4px;top:50%;width:24px;height:24px;margin-top:-12px;background:linear-gradient(var(--blue),var(--blue)) center/100% 3px no-repeat,linear-gradient(var(--blue),var(--blue)) center/3px 100% no-repeat;transition:transform .2s}
+details[open]>summary::after{transform:rotate(45deg)}
+summary:hover{color:var(--blue)}
+.ans{padding:0 0 40px;max-width:40em}
+.ans p{margin:0 0 16px}
+.ans p:last-child{margin-bottom:0}
+.ans ul{margin:0;padding-left:1.1em}
+.ans li{margin:0 0 8px}
+.ans li::marker{color:var(--blue)}
+.ans a{color:var(--blue);font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.ans a:hover{text-decoration-thickness:2px}
+.fig{float:right;width:calc(var(--w) * 1px);height:auto;margin:6px 0 12px 16px;overflow:visible}
+.ans::after{content:"";display:block;clear:both}
+.ans .firms{clear:both;margin:16px 0 0;padding-left:1.1em;columns:2;column-gap:40px;width:fit-content;max-width:100%}
+.ans .firms li{break-inside:avoid}
+.ans .firms a{color:var(--slate);font-weight:400;text-decoration-color:var(--blue)}
+.ans .firms a:hover{color:var(--blue)}
+@media(min-width:720px){.ans .firms{column-gap:72px}}
+@media(min-width:720px){.fig{width:calc(var(--w) * 1.6px);margin:10px 0 16px 40px}}
+@media(min-width:720px){summary{font-size:36px;padding-block:32px}.ans{font-size:24px}}
+</style>
+<main class="band">
+  <div class="grid">
+    <div class="faq">
+
+      <details id="what-to-do" open>
+        <summary>What Do I Need to Do?</summary>
+        <div class="ans">
+          <svg class="fig" viewBox="23.4 23.4 113.2 53.2" style="--w:113.2" aria-hidden="true"><circle cx="26" cy="26" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="38" cy="26" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="50" cy="26" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="62" cy="26" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="74" cy="26" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="86" cy="26" r="2.6" fill="#1335BB"/><circle cx="98" cy="26" r="2.6" fill="#1335BB"/><circle cx="110" cy="26" r="2.6" fill="#1335BB"/><circle cx="122" cy="26" r="2.6" fill="#1335BB"/><circle cx="134" cy="26" r="2.6" fill="#1335BB"/><circle cx="26" cy="38" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="38" cy="38" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="50" cy="38" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="62" cy="38" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="74" cy="38" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="86" cy="38" r="2.6" fill="#1335BB"/><circle cx="98" cy="38" r="2.6" fill="#1335BB"/><circle cx="110" cy="38" r="2.6" fill="#1335BB"/><circle cx="122" cy="38" r="2.6" fill="#1335BB"/><circle cx="134" cy="38" r="2.6" fill="#1335BB"/><circle cx="26" cy="50" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="38" cy="50" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="50" cy="50" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="62" cy="50" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="74" cy="50" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="86" cy="50" r="2.6" fill="#1335BB"/><circle cx="98" cy="50" r="2.6" fill="#1335BB"/><circle cx="110" cy="50" r="2.6" fill="#1335BB"/><circle cx="122" cy="50" r="2.6" fill="#1335BB"/><circle cx="134" cy="50" r="2.6" fill="#1335BB"/><circle cx="26" cy="62" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="38" cy="62" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="50" cy="62" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="62" cy="62" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="74" cy="62" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="86" cy="62" r="2.6" fill="#1335BB"/><circle cx="98" cy="62" r="2.6" fill="#1335BB"/><circle cx="110" cy="62" r="2.6" fill="#1335BB"/><circle cx="122" cy="62" r="2.6" fill="#1335BB"/><circle cx="134" cy="62" r="2.6" fill="#1335BB"/><circle cx="26" cy="74" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="38" cy="74" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="50" cy="74" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="62" cy="74" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="74" cy="74" r="2.6" fill="rgba(45,41,38,.3)"/><circle cx="86" cy="74" r="2.6" fill="#1335BB"/><circle cx="98" cy="74" r="2.6" fill="#1335BB"/><circle cx="110" cy="74" r="2.6" fill="#1335BB"/><circle cx="122" cy="74" r="2.6" fill="#1335BB"/><circle cx="134" cy="74" r="2.6" fill="#1335BB"/></svg>
+          <p>At present, nothing. No known exploits can, as of December 2026, steal your coins.</p>
+          <p>When the upgrade arrives, your wallet will offer you a new kind of address, and you will send your old coins to it. If you hold your bitcoin on an exchange or custodian, they will make the move on your behalf; many are already preparing for that migration.</p>
+          <p>Until then:</p>
+          <ul>
+            <li>Never share your seed phrase online.</li>
+            <li>Use a fresh address for every incoming payment. Most modern wallets will do this for you.</li>
+            <li>Keep your wallet software up-to-date.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details id="timeline">
+        <summary>When Is Bitcoin Upgrading? How?</summary>
+        <div class="ans">
+          <svg class="fig" viewBox="17 45 126.5 10" style="--w:126.5" aria-hidden="true"><circle cx="20" cy="50" r="2.8" fill="#2D2926"/><circle cx="30" cy="50" r="2.8" fill="#2D2926"/><circle cx="40" cy="50" r="2.8" fill="#2D2926"/><circle cx="50" cy="50" r="2.8" fill="#2D2926"/><circle cx="60" cy="50" r="2.8" fill="#2D2926"/><circle cx="70" cy="50" r="2.8" fill="#2D2926"/><circle cx="80" cy="50" r="4.6" fill="#1335BB"/><circle cx="90" cy="50" r="2.4" fill="none" stroke="#2D2926" stroke-width="1"/><circle cx="100" cy="50" r="2.4" fill="none" stroke="#2D2926" stroke-width="1"/><circle cx="110" cy="50" r="2.4" fill="none" stroke="#2D2926" stroke-width="1"/><circle cx="120" cy="50" r="2.4" fill="none" stroke="#2D2926" stroke-width="1"/><circle cx="130" cy="50" r="2.4" fill="none" stroke="#2D2926" stroke-width="1"/><circle cx="140" cy="50" r="2.4" fill="none" stroke="#2D2926" stroke-width="1"/></svg>
+          <p>Developers have already proposed new techniques to keep bitcoin safe from AI- or quantum-fueled exploits. Those techniques are, as of December 2026, under community review, and will be released in more complete form by January 2027.</p>
+          <p>Bitcoin is not a company and has no CEO. But leading firms that rely on Bitcoin are contributing to the effort to draft, review, and implement its software, including:</p>
+          <ul class="firms">
+            <li><a href="https://www.anchorage.com">Anchorage Digital</a></li>
+            <li><a href="https://www.ark-invest.com">ARK Invest</a></li>
+            <li><a href="https://www.blackrock.com">BlackRock</a></li>
+            <li><a href="https://block.xyz">Block</a></li>
+            <li><a href="https://blockstream.com">Blockstream</a></li>
+            <li><a href="https://www.coinbase.com">Coinbase</a></li>
+            <li><a href="https://www.fidelitydigitalassets.com">Fidelity Digital Assets</a></li>
+            <li><a href="https://www.galaxy.com">Galaxy</a></li>
+            <li><a href="https://www.strategy.com">Strategy</a></li>
+          </ul>
+        </div>
+      </details>
+
+      <details id="press">
+        <summary>Press.</summary>
+        <div class="ans">
+          <svg class="fig" viewBox="11.6 16.6 138.8 66.8" style="--w:138.8" aria-hidden="true"><circle cx="15" cy="20" r="3.4" fill="#03163E"/><circle cx="25" cy="20" r="3.17" fill="#03163E"/><circle cx="35" cy="20" r="2.94" fill="#03163E"/><circle cx="45" cy="20" r="2.71" fill="#03163E"/><circle cx="55" cy="20" r="2.48" fill="#03163E"/><circle cx="65" cy="20" r="2.25" fill="#03163E"/><circle cx="75" cy="20" r="2.02" fill="#03163E"/><circle cx="85" cy="20" r="1.79" fill="#03163E"/><circle cx="95" cy="20" r="1.56" fill="#03163E"/><circle cx="105" cy="20" r="1.33" fill="#03163E"/><circle cx="115" cy="20" r="1.1" fill="#03163E"/><circle cx="125" cy="20" r="0.87" fill="#03163E"/><circle cx="135" cy="20" r="0.64" fill="#03163E"/><circle cx="145" cy="20" r="0.41" fill="#03163E"/><circle cx="20" cy="30" r="3.4" fill="#03163E"/><circle cx="30" cy="30" r="3.17" fill="#03163E"/><circle cx="40" cy="30" r="2.94" fill="#03163E"/><circle cx="50" cy="30" r="2.71" fill="#03163E"/><circle cx="60" cy="30" r="2.48" fill="#03163E"/><circle cx="70" cy="30" r="2.25" fill="#03163E"/><circle cx="80" cy="30" r="2.02" fill="#03163E"/><circle cx="90" cy="30" r="1.79" fill="#03163E"/><circle cx="100" cy="30" r="1.56" fill="#03163E"/><circle cx="110" cy="30" r="1.33" fill="#03163E"/><circle cx="120" cy="30" r="1.1" fill="#03163E"/><circle cx="130" cy="30" r="0.87" fill="#03163E"/><circle cx="140" cy="30" r="0.64" fill="#03163E"/><circle cx="150" cy="30" r="0.41" fill="#03163E"/><circle cx="15" cy="40" r="3.4" fill="#03163E"/><circle cx="25" cy="40" r="3.17" fill="#03163E"/><circle cx="35" cy="40" r="2.94" fill="#03163E"/><circle cx="45" cy="40" r="2.71" fill="#03163E"/><circle cx="55" cy="40" r="2.48" fill="#03163E"/><circle cx="65" cy="40" r="2.25" fill="#03163E"/><circle cx="75" cy="40" r="2.02" fill="#03163E"/><circle cx="85" cy="40" r="1.79" fill="#03163E"/><circle cx="95" cy="40" r="1.56" fill="#03163E"/><circle cx="105" cy="40" r="1.33" fill="#03163E"/><circle cx="115" cy="40" r="1.1" fill="#03163E"/><circle cx="125" cy="40" r="0.87" fill="#03163E"/><circle cx="135" cy="40" r="0.64" fill="#03163E"/><circle cx="145" cy="40" r="0.41" fill="#03163E"/><circle cx="20" cy="50" r="3.4" fill="#03163E"/><circle cx="30" cy="50" r="3.17" fill="#03163E"/><circle cx="40" cy="50" r="2.94" fill="#03163E"/><circle cx="50" cy="50" r="2.71" fill="#03163E"/><circle cx="60" cy="50" r="2.48" fill="#03163E"/><circle cx="70" cy="50" r="2.25" fill="#03163E"/><circle cx="80" cy="50" r="2.02" fill="#03163E"/><circle cx="90" cy="50" r="1.79" fill="#03163E"/><circle cx="100" cy="50" r="1.56" fill="#03163E"/><circle cx="110" cy="50" r="1.33" fill="#03163E"/><circle cx="120" cy="50" r="1.1" fill="#03163E"/><circle cx="130" cy="50" r="0.87" fill="#03163E"/><circle cx="140" cy="50" r="0.64" fill="#03163E"/><circle cx="150" cy="50" r="0.41" fill="#03163E"/><circle cx="15" cy="60" r="3.4" fill="#03163E"/><circle cx="25" cy="60" r="3.17" fill="#03163E"/><circle cx="35" cy="60" r="2.94" fill="#03163E"/><circle cx="45" cy="60" r="2.71" fill="#03163E"/><circle cx="55" cy="60" r="2.48" fill="#03163E"/><circle cx="65" cy="60" r="2.25" fill="#03163E"/><circle cx="75" cy="60" r="2.02" fill="#03163E"/><circle cx="85" cy="60" r="1.79" fill="#03163E"/><circle cx="95" cy="60" r="1.56" fill="#03163E"/><circle cx="105" cy="60" r="1.33" fill="#03163E"/><circle cx="115" cy="60" r="1.1" fill="#03163E"/><circle cx="125" cy="60" r="0.87" fill="#03163E"/><circle cx="135" cy="60" r="0.64" fill="#03163E"/><circle cx="145" cy="60" r="0.41" fill="#03163E"/><circle cx="20" cy="70" r="3.4" fill="#03163E"/><circle cx="30" cy="70" r="3.17" fill="#03163E"/><circle cx="40" cy="70" r="2.94" fill="#03163E"/><circle cx="50" cy="70" r="2.71" fill="#03163E"/><circle cx="60" cy="70" r="2.48" fill="#03163E"/><circle cx="70" cy="70" r="2.25" fill="#03163E"/><circle cx="80" cy="70" r="2.02" fill="#03163E"/><circle cx="90" cy="70" r="1.79" fill="#03163E"/><circle cx="100" cy="70" r="1.56" fill="#03163E"/><circle cx="110" cy="70" r="1.33" fill="#03163E"/><circle cx="120" cy="70" r="1.1" fill="#03163E"/><circle cx="130" cy="70" r="0.87" fill="#03163E"/><circle cx="140" cy="70" r="0.64" fill="#03163E"/><circle cx="150" cy="70" r="0.41" fill="#03163E"/><circle cx="15" cy="80" r="3.4" fill="#03163E"/><circle cx="25" cy="80" r="3.17" fill="#03163E"/><circle cx="35" cy="80" r="2.94" fill="#03163E"/><circle cx="45" cy="80" r="2.71" fill="#03163E"/><circle cx="55" cy="80" r="2.48" fill="#03163E"/><circle cx="65" cy="80" r="2.25" fill="#03163E"/><circle cx="75" cy="80" r="2.02" fill="#03163E"/><circle cx="85" cy="80" r="1.79" fill="#03163E"/><circle cx="95" cy="80" r="1.56" fill="#03163E"/><circle cx="105" cy="80" r="1.33" fill="#03163E"/><circle cx="115" cy="80" r="1.1" fill="#03163E"/><circle cx="125" cy="80" r="0.87" fill="#03163E"/><circle cx="135" cy="80" r="0.64" fill="#03163E"/><circle cx="145" cy="80" r="0.41" fill="#03163E"/></svg>
+          <p>We are happy to consult with reporters who’d like to get this story right. For interviews, background, or other comments, write to <a href="mailto:info@finneyfoundation.org">info@finneyfoundation.org</a>.</p>
+        </div>
+      </details>
+
+      <details id="technical">
+        <summary>Technical.</summary>
+        <div class="ans">
+          <svg class="fig" viewBox="22.4 22.4 115.2 55.2" style="--w:115.2" aria-hidden="true"><circle cx="25" cy="25" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="35" cy="25" r="2.6" fill="#03163E"/><circle cx="45" cy="25" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="55" cy="25" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="65" cy="25" r="2.6" fill="#03163E"/><circle cx="75" cy="25" r="2.6" fill="#1335BB"/><circle cx="85" cy="25" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="95" cy="25" r="2.6" fill="#03163E"/><circle cx="105" cy="25" r="2.6" fill="#03163E"/><circle cx="115" cy="25" r="2.6" fill="#1335BB"/><circle cx="125" cy="25" r="2.6" fill="#03163E"/><circle cx="135" cy="25" r="2.6" fill="#03163E"/><circle cx="25" cy="35" r="2.6" fill="#03163E"/><circle cx="35" cy="35" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="45" cy="35" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="55" cy="35" r="2.6" fill="#03163E"/><circle cx="65" cy="35" r="2.6" fill="#03163E"/><circle cx="75" cy="35" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="85" cy="35" r="2.6" fill="#03163E"/><circle cx="95" cy="35" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="105" cy="35" r="2.6" fill="#03163E"/><circle cx="115" cy="35" r="2.6" fill="#03163E"/><circle cx="125" cy="35" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="135" cy="35" r="2.6" fill="#1335BB"/><circle cx="25" cy="45" r="2.6" fill="#03163E"/><circle cx="35" cy="45" r="2.6" fill="#03163E"/><circle cx="45" cy="45" r="2.6" fill="#03163E"/><circle cx="55" cy="45" r="2.6" fill="#03163E"/><circle cx="65" cy="45" r="2.6" fill="#03163E"/><circle cx="75" cy="45" r="2.6" fill="#03163E"/><circle cx="85" cy="45" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="95" cy="45" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="105" cy="45" r="2.6" fill="#03163E"/><circle cx="115" cy="45" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="125" cy="45" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="135" cy="45" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="25" cy="55" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="35" cy="55" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="45" cy="55" r="2.6" fill="#03163E"/><circle cx="55" cy="55" r="2.6" fill="#03163E"/><circle cx="65" cy="55" r="2.6" fill="#03163E"/><circle cx="75" cy="55" r="2.6" fill="#03163E"/><circle cx="85" cy="55" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="95" cy="55" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="105" cy="55" r="2.6" fill="#03163E"/><circle cx="115" cy="55" r="2.6" fill="#1335BB"/><circle cx="125" cy="55" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="135" cy="55" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="25" cy="65" r="2.6" fill="#03163E"/><circle cx="35" cy="65" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="45" cy="65" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="55" cy="65" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="65" cy="65" r="2.6" fill="#03163E"/><circle cx="75" cy="65" r="2.6" fill="#03163E"/><circle cx="85" cy="65" r="2.6" fill="#1335BB"/><circle cx="95" cy="65" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="105" cy="65" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="115" cy="65" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="125" cy="65" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="135" cy="65" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="25" cy="75" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="35" cy="75" r="2.6" fill="#1335BB"/><circle cx="45" cy="75" r="2.6" fill="#03163E"/><circle cx="55" cy="75" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="65" cy="75" r="2.6" fill="#03163E"/><circle cx="75" cy="75" r="2.6" fill="rgba(3,22,62,.1)"/><circle cx="85" cy="75" r="2.6" fill="#03163E"/><circle cx="95" cy="75" r="2.6" fill="#03163E"/><circle cx="105" cy="75" r="2.6" fill="#03163E"/><circle cx="115" cy="75" r="2.6" fill="#1335BB"/><circle cx="125" cy="75" r="2.6" fill="#1335BB"/><circle cx="135" cy="75" r="2.6" fill="#03163E"/></svg>
+          <p>If you have novel exploits to disclose, or want to get involved with community work to upgrade bitcoin, contact the Bitcoin Security Consortium: <a href="https://x.com/BTCconsortium">https://x.com/BTCconsortium</a></p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</main>
+
+<style>
+.foot{padding-top:0}
+.foot .home{grid-column:1/-1;justify-self:start;display:block;padding:4px 0}
+.foot img{display:block;width:clamp(120px,9vw,144px);height:auto}
+</style>
+<footer class="foot band">
+  <div class="grid">
+    <a class="home" href="https://finneyfoundation.org"><img src="wm-navy.png" width="654" height="232" alt="Finney Foundation"></a>
+  </div>
+</footer>
+
+<script>
+{
+  const SEG={0:"abcdef",1:"bc",2:"abdeg",3:"abcdg",4:"bcfg",5:"acdfg",6:"acdefg",7:"abc",8:"abcdefg",9:"abcdfg",F:"aefg",R:"eg",S:"acdfg",A:"abcefg","-":"g"};
+  const r=n=>Math.round(n*10)/10;
+  const H=(cx,cy,L,t)=>[[cx-L/2,cy],[cx-L/2+t/2,cy-t/2],[cx+L/2-t/2,cy-t/2],[cx+L/2,cy],[cx+L/2-t/2,cy+t/2],[cx-L/2+t/2,cy+t/2]].map(p=>p.map(r).join(",")).join(" ");
+  const V=(cx,cy,L,t)=>[[cx,cy-L/2],[cx+t/2,cy-L/2+t/2],[cx+t/2,cy+L/2-t/2],[cx,cy+L/2],[cx-t/2,cy+L/2-t/2],[cx-t/2,cy-L/2+t/2]].map(p=>p.map(r).join(",")).join(" ");
+  const cell=(key,x,y,w,h,t)=>{
+    const g=t*.2,lh=w-t-2*g,lv=h/2-t/2-2*g,y1=(t/2+h/2)/2,y2=(h/2+h-t/2)/2;
+    const P={a:H(w/2,t/2,lh,t),b:V(w-t/2,y1,lv,t),c:V(w-t/2,y2,lv,t),d:H(w/2,h-t/2,lh,t),e:V(t/2,y2,lv,t),f:V(t/2,y1,lv,t),g:H(w/2,h/2,lh,t)};
+    return `<g data-k="${key}" transform="translate(${x} ${y})">`+Object.entries(P).map(([k,p])=>`<polygon data-s="${k}" points="${p}"/>`).join("")+"</g>";
+  };
+  const cells=[];
+  for(let i=0;i<8;i++)cells.push(cell("n"+i,40+i*36,28,28,48,7));
+  [["h0",40],["h1",140],["m0",268],["m1",368]].forEach(([k,x])=>cells.push(cell(k,x,106,80,156,17)));
+  ["s0","s1"].forEach((k,i)=>cells.push(cell(k,478+i*60,168,48,94,11)));
+  const face=document.getElementById("face");
+  face.innerHTML=`<g transform="translate(22 0) skewX(-6)">${cells.join("")}<rect class="on" x="236" y="146" width="15" height="15"/><rect class="on" x="236" y="208" width="15" height="15"/><text id="ap" class="on" x="480" y="148" font-size="32" font-weight="700" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">PM</text></g>`;
+  const groups={};
+  face.querySelectorAll("g[data-k]").forEach(g=>groups[g.dataset.k]=g);
+  const ap=document.getElementById("ap");
+  const put=(k,ch)=>{const on=SEG[ch]||"";for(const p of groups[k].children)p.classList.toggle("on",on.includes(p.dataset.s))};
+  const two=n=>String(n).padStart(2,"0");
+  const show=t=>{
+    let s=86397+t,date="12-31-99";
+    if(s>=86400){s-=86400;date="01-01-00"}
+    const h24=Math.floor(s/3600),m=Math.floor(s%3600/60),sec=s%60,h12=h24%12||12;
+    const hh=String(h12).padStart(2," ");
+    [...date].forEach((c,i)=>put("n"+i,c));
+    put("h0",hh[0]===" "?"":hh[0]);put("h1",hh[1]);
+    put("m0",two(m)[0]);put("m1",two(m)[1]);
+    put("s0",two(sec)[0]);put("s1",two(sec)[1]);
+    ap.textContent=h24<12?"AM":"PM";
+  };
+  const still=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let t=0;
+  if(still){show(3)}else{show(t);setInterval(()=>{t++;show(t)},1000)}
+
+  const openFaq=id=>{const d=id&&document.getElementById(id);if(d&&d.tagName==="DETAILS"){d.open=true;d.scrollIntoView({block:"start"})}};
+  window.addEventListener("hashchange",()=>openFaq(decodeURIComponent(location.hash.slice(1))));
+  if(location.hash)openFaq(decodeURIComponent(location.hash.slice(1)));
+}
+</script>
+</body>
+</html>
